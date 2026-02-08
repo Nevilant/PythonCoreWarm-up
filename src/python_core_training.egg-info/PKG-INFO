@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: python-core-training
+Version: 0.1.0
+Summary: Core Python training project
+Author: Nevi
+Requires-Python: >=3.11

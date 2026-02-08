@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/core/__init__.py
+src/core/calculator.py
+src/core/cli.py
+src/core/statistics.py
+src/python_core_training.egg-info/PKG-INFO
+src/python_core_training.egg-info/SOURCES.txt
+src/python_core_training.egg-info/dependency_links.txt
+src/python_core_training.egg-info/top_level.txt
