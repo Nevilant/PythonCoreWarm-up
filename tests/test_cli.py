@@ -91,3 +91,26 @@ def test_cli_errors_unknown_commands(capsys, cli_case_factory, group, command, t
 
     assert code == code_expected
     assert out_expected in out
+
+
+@pytest.mark.parametrize(
+    "unknown_group, command, tail, expected_code, expected_out",
+    [
+        ("wut", "add", ["--a","1","--b","2"], 2, "Unknown group: wut")
+    ],
+    ids=[
+        "unknown_group",
+    ]
+)
+def test_cli_errors_unknown_groups(capsys, cli_case_factory, unknown_group, command, tail, expected_code, expected_out):
+    args, code_expected, out_expected = cli_case_factory(
+        command,
+        group=unknown_group,
+        bad_tail=tail,
+        expected_code=expected_code,
+        expected_out=expected_out,
+    )
+    code, out = _run_cli_case(capsys, args)
+
+    assert code == code_expected
+    assert out_expected in out
